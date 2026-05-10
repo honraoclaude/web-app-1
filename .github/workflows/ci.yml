@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build:
+    name: Build & Type Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Build
+        run: npm run build
+        env:
+          # Dummy values so Next.js build doesn't fail on missing env vars
+          MONGODB_URI: mongodb+srv://placeholder:placeholder@cluster0.example.mongodb.net/test
+          JWT_SECRET: ci-build-secret-placeholder-32chars
+          ADMIN_EMAIL: ci@example.com
+          ADMIN_PASSWORD: CIPassword123!
+          ANTHROPIC_API_KEY: sk-ant-placeholder
+          NEXT_PUBLIC_SITE_URL: https://example.com
