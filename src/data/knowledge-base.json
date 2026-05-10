@@ -1,0 +1,96 @@
+{
+  "company": "Milestone Global IT Limited",
+  "entries": [
+    {
+      "id": "what-we-do",
+      "category": "About",
+      "question": "What does Milestone Global IT do?",
+      "answer": "Milestone Global IT Limited helps local businesses grow by deploying intelligent AI agents. Our agents handle customer enquiries, book appointments, capture leads, and provide 24/7 support — all without requiring any technical knowledge from you.",
+      "keywords": ["what", "do", "milestone", "global", "about", "company", "business", "ai", "agent", "help"]
+    },
+    {
+      "id": "services",
+      "category": "Services",
+      "question": "What services do you offer?",
+      "answer": "We offer four core AI agent services: (1) AI Receptionist — handles calls and live chat 24/7; (2) Lead Capture Agent — qualifies website visitors and books demos; (3) Appointment Booking Agent — manages your calendar automatically; (4) Customer Support Agent — answers FAQs and resolves common issues instantly.",
+      "keywords": ["services", "offer", "products", "receptionist", "lead", "capture", "appointment", "booking", "support", "chat", "what"]
+    },
+    {
+      "id": "pricing",
+      "category": "Pricing",
+      "question": "How much does it cost?",
+      "answer": "We currently offer a £0 setup cost during our launch promotion — you only pay when you see results. Our monthly plans start from £299/month depending on the agent type and usage volume. Contact us for a custom quote tailored to your business.",
+      "keywords": ["price", "pricing", "cost", "how much", "fee", "monthly", "plan", "pay", "payment", "free", "setup", "pound", "gbp"]
+    },
+    {
+      "id": "setup-time",
+      "category": "Process",
+      "question": "How long does setup take?",
+      "answer": "Most businesses are live within 3–5 business days. Our team handles everything: configuration, training the agent on your business knowledge, testing, and deployment. You don't need to do anything technical.",
+      "keywords": ["setup", "time", "long", "quick", "fast", "days", "weeks", "how long", "start", "launch", "begin", "ready"]
+    },
+    {
+      "id": "industries",
+      "category": "About",
+      "question": "What industries do you work with?",
+      "answer": "We work with a wide range of local businesses including: restaurants and cafes, salons and beauty studios, dental and medical clinics, solicitors and accountants, estate agents, gyms and fitness studios, and retail shops. If you serve local customers, we can build an agent for you.",
+      "keywords": ["industry", "industries", "sector", "restaurant", "salon", "dental", "medical", "clinic", "legal", "estate", "gym", "retail", "local", "business type"]
+    },
+    {
+      "id": "gdpr",
+      "category": "Security",
+      "question": "Is it GDPR compliant and secure?",
+      "answer": "Yes. All data is encrypted in transit and at rest, hosted on UK servers, and fully compliant with GDPR regulations. We sign a Data Processing Agreement (DPA) with every client. Your customers' data never leaves the UK.",
+      "keywords": ["gdpr", "compliant", "compliance", "data", "privacy", "security", "secure", "encryption", "uk", "protection", "dpa", "safe"]
+    },
+    {
+      "id": "human-escalation",
+      "category": "Features",
+      "question": "What happens when the AI cannot answer a question?",
+      "answer": "Every agent has human escalation built in. When a conversation exceeds the agent's knowledge or the customer requests a human, the agent seamlessly transfers the conversation to your team via email or notification — no dropped conversations.",
+      "keywords": ["human", "escalation", "transfer", "handover", "cannot", "answer", "agent", "fail", "fallback", "staff", "real person"]
+    },
+    {
+      "id": "technical-requirements",
+      "category": "Process",
+      "question": "Do I need technical knowledge to use this?",
+      "answer": "No. Zero technical knowledge required. Our team handles all setup, training, and ongoing maintenance. You get a simple dashboard to view conversations and leads. We manage the AI so you can focus on running your business.",
+      "keywords": ["technical", "tech", "knowledge", "coding", "code", "developer", "complex", "difficult", "easy", "simple", "manage"]
+    },
+    {
+      "id": "contract",
+      "category": "Pricing",
+      "question": "Are there long-term contracts?",
+      "answer": "No long-term contracts. Our service is month-to-month and you can cancel anytime with 30 days notice. We believe in earning your business every month through results.",
+      "keywords": ["contract", "lock", "locked", "commitment", "cancel", "cancellation", "term", "month", "leave", "exit", "tied"]
+    },
+    {
+      "id": "demo",
+      "category": "Getting Started",
+      "question": "How do I get started or book a demo?",
+      "answer": "Getting started is easy. Fill out our contact form or use the chat widget to speak with our AI assistant. We'll schedule a free 30-minute demo call where we show you exactly how an agent would work for your specific business. No commitment required.",
+      "keywords": ["demo", "start", "get started", "contact", "book", "call", "meeting", "try", "free", "consultation", "speak", "begin"]
+    },
+    {
+      "id": "integrations",
+      "category": "Features",
+      "question": "What systems does it integrate with?",
+      "answer": "Our agents integrate with popular tools including: Google Calendar, Calendly (bookings), WhatsApp, Facebook Messenger, website live chat, email systems, and most CRM platforms. Custom integrations are available on request.",
+      "keywords": ["integrate", "integration", "connect", "calendar", "whatsapp", "facebook", "crm", "email", "website", "system", "api", "plugin"]
+    },
+    {
+      "id": "reporting",
+      "category": "Features",
+      "question": "How do I track performance and see results?",
+      "answer": "Every client gets access to a real-time dashboard showing: total conversations handled, leads captured, bookings made, resolution rate, and escalations to humans. You can view daily, weekly, and monthly reports.",
+      "keywords": ["report", "reporting", "dashboard", "track", "analytics", "performance", "stats", "statistics", "metrics", "data", "view", "results"]
+    },
+    {
+      "id": "contact",
+      "category": "Contact",
+      "question": "How do I contact Milestone Global IT?",
+      "answer": "You can reach us via: Email — hello@milestoneglobalit.com | Phone — +44 20 1234 5678 | Contact form on our website at /contact | Or chat with our AI assistant on this page. We respond to all enquiries within 1 business day.",
+      "keywords": ["contact", "reach", "email", "phone", "call", "get in touch", "speak", "talk", "hello", "enquiry"]
+    }
+  ]
+}

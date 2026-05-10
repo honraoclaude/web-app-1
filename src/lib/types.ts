@@ -32,3 +32,8 @@ export interface ChatMessage {
   role: 'bot' | 'user'
   text: string
 }
+
+export interface ConversationTurn {
+  role: 'user' | 'assistant'
+  content: string
+}
